@@ -1,0 +1,14 @@
+﻿.env
+*.log
+.DS_Store
+Thumbs.db
+**/build/
+**/.dart_tool/
+**/.flutter-plugins*
+**/local.properties
+**/node_modules/
+**/dist/
+**/bin/
+**/obj/
+**/__pycache__/
+**/.venv/
